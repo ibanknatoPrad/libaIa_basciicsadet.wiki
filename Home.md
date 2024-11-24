@@ -1,4 +1,7 @@
-Welcome to the libaIa_basciicsadet wiki!
+[Welcome to the libaIa_basciicsadet wiki!
+](https://github.com/ibanknatoPrad/Aladun_libaIa_basciicsadet/wiki/)
+
+# Aladin_master_branch
 
 ЛА и АиА. и конечно жек моя ФАвориткА всех ДвоюриДнАЯ СЕСТРА сАсинА и можем Делать чего не ожиДали, угощаетесь братвурст, салями сасиси ... хвАрцу "-", Ду бист мейн лебенс шатс, хварцy hör zu just for few of u$.
 
